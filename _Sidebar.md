@@ -1,3 +1,1 @@
-[Home](Home) 
-Intro
-Final
+[Custom Home](https://github.com/engnilesh/beginning/wiki)
